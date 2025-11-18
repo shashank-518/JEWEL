@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diamond Jewellery — GemCraft</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<script>
+ const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("navLinks");
+
+  // Toggle menu
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+
+  // Close when clicking any menu item
+  document.querySelectorAll(".close-menu").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+    });
+  });
+
+  // Close when clicking outside menu
+  document.addEventListener("click", (event) => {
+    if (!hamburger.contains(event.target) && !navLinks.contains(event.target)) {
+      navLinks.classList.remove("open");
+    }
+  });
+</script>
+<body>
+
+  <header class="header">
+       <nav class="navbar">
+    <h2 class="logo">GemCraft</h2>
+
+    <!-- HAMBURGER ICON -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- NAV LINKS -->
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="gold.html">Gold</a>
+      <a href="silver.html">Silver</a>
+    </div>
+  </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Diamond Jewellery</h2>
+
+    <div class="products-grid">
+
+      <!-- 1 -->
+      <div class="product-card">
+        <img src="images/DiamondRING.avif" alt="Diamond Ring">
+        <div class="product-info">
+          <h3>Diamond Ring</h3>
+          <p>Lovely diamond solitaire set in white gold.</p>
+          <div class="price">₹ 1,20,000</div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="product-card">
+        <img src="images/DiamondEar.png" alt="Diamond Earrings">
+        <div class="product-info">
+          <h3>Diamond Earrings</h3>
+          <p>Sparkling diamond stud earrings in a classic setting.</p>
+          <div class="price">₹ 90,000</div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="product-card">
+        <img src="images/DiamondPend.png" alt="Diamond Pendant">
+        <div class="product-info">
+          <h3>Diamond Pendant</h3>
+          <p>Elegant diamond pendant on a delicate chain.</p>
+          <div class="price">₹ 75,000</div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="product-card">
+        <img src="images/DiamondBraclet.png" alt="Diamond Bracelet">
+        <div class="product-info">
+          <h3>Diamond Bracelet</h3>
+          <p>Stunning diamond bracelet with elegant craftsmanship.</p>
+          <div class="price">₹ 1,50,000</div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="product-card">
+        <img src="images/DiamondNECK.jpg" alt="Diamond Necklace">
+        <div class="product-info">
+          <h3>Diamond Necklace</h3>
+          <p>Premium diamond necklace perfect for grand occasions.</p>
+          <div class="price">₹ 2,40,000</div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="product-card">
+        <img src="images/DaimondChain.jpg" alt="Diamond Chain">
+        <div class="product-info">
+          <h3>Diamond Chain</h3>
+          <p>Elegant chain featuring small diamonds for subtle sparkle.</p>
+          <div class="price">₹ 1,10,000</div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="product-card">
+        <img src="images/DIamondNose.jpg" alt="Diamond Nose Pin">
+        <div class="product-info">
+          <h3>Diamond Nose Pin</h3>
+          <p>Minimal diamond nose pin with a delicate finish.</p>
+          <div class="price">₹ 15,000</div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="product-card">
+        <img src="images/DaimondBangle.jpg" alt="Diamond Bangles">
+        <div class="product-info">
+          <h3>Diamond Bangles</h3>
+          <p>Beautiful diamond bangles crafted to perfection.</p>
+          <div class="price">₹ 3,20,000</div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="product-card">
+        <img src="images/DiamondCuff.jpg" alt="Diamond Cufflinks">
+        <div class="product-info">
+          <h3>Diamond Cufflinks</h3>
+          <p>Premium cufflinks studded with brilliant-cut diamonds.</p>
+          <div class="price">₹ 85,000</div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+ <footer class="footer">
+  <p>© 2025 GemCraft Jewellery — All Rights Reserved</p>
+
+  <div class="social-links">
+    <a href="http://www.linkedin.com/in/gem-craft-12401a373" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://x.com/Gemcraftjewels?t=H3Fut3Ys-odZ0WhLrxZqyA&s=08" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://www.facebook.com/share/1FDe2jQCtF/" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.instagram.com/_gemcraft.jewels__?igsh=MWNqY2MxazM0YzFvdw%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+</footer>
+
+</body>
+</html>
